@@ -2,13 +2,14 @@ import { inject, Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { User } from '../models/user.model';
+import { API_CONFIG } from '../config/api.config';
 
 @Injectable({
   providedIn: 'root'
 })
 export class UsersApiService {
   private readonly http = inject(HttpClient);
-  private readonly baseUrl = 'https://jsonplaceholder.typicode.com/users';
+  private readonly baseUrl = `${API_CONFIG.baseUrl}${API_CONFIG.endpoints.users}`;
 
   getUsers(): Observable<User[]> {
     return this.http.get<User[]>(this.baseUrl);

@@ -1,0 +1,9 @@
+{
+  "/api": {
+    "target": "http://82.165.174.28",
+    "secure": false,
+    "changeOrigin": true,
+    "logLevel": "debug"
+  }
+}
+

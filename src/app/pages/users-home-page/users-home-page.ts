@@ -2,10 +2,11 @@ import { Component, computed, inject, OnInit, signal } from '@angular/core';
 import { UsersService } from '../../services/user.service';
 import { User } from '../../models/user.model';
 import { UserCard } from "../../components/user-card/user-card";
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-users-home-page',
-  imports: [UserCard],
+  imports: [UserCard, RouterLink],
   templateUrl: './users-home-page.html',
   styleUrl: './users-home-page.scss',
   standalone: true
