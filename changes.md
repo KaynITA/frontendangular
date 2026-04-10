@@ -111,7 +111,7 @@ Aggiungere una **Login page** al progetto e impedire l’accesso alle pagine `/u
   - File: `src/app/services/products.service.ts`
   - Separati:
     - livello API (`ProductsApiService`, HTTP reale)
-    - livello applicativo (`ProductsService`, gestione stato/loading/error + fallback mock)
+    - livello applicativo (`ProductsService`, gestione stato/loading/efrontEnd26rror + fallback mock)
 
 - **Product page adattata a caricamento asincrono**
   - File: `src/app/pages/product-page/product-page.{ts,html,scss}`
@@ -136,13 +136,12 @@ Aggiungere una **Login page** al progetto e impedire l’accesso alle pagine `/u
 
 ## Integrazione login/register con Swagger backend
 
-- Documento API usato: [Swagger UI](http://82.165.174.28/api/docs)
 - Spec OpenAPI usata per i payload: `POST /auth/login` e `POST /auth/register`
 
 ### Modifiche principali
 - `src/app/config/api.config.ts`
   - aggiunti `authBaseUrl`, `endpoints.login`, `endpoints.register`
-- `src/app/services/auth-api.service.ts`
+- `srfrontEnd26c/app/services/auth-api.service.ts`
   - nuovo service HTTP con:
     - `login({ email, password })`
     - `register({ name, surname, email, password, privacy_level })`
